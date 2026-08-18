@@ -1,33 +1,29 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,100:1e1e1e&height=180&section=header&text=Welcome%20to%20Hammad's%20Starbase%20%E2%9C%8D%EF%B8%8F&fontColor=00FFFF&fontSize=30&animation=twinkling"/>
+# Hammad Hassan
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00FFFF&center=true&vCenter=true&width=800&lines=Greetings+Earthlings+%F0%9F%8C%8D;I+am+Hammad%2C+Code+Sentinel+%E2%9A%A1;Building+AI+Systems+from+the+Future+%F0%9F%94%AE;Monitoring+code+from+the+Alpha+Quadrant..." alt="Typing SVG" />
-</p>
+Final-year CS student who'd rather ship something that catches real errors than build another to-do app. Currently splitting time between EEG signal research, a Windows AI-overlay FYP, and running a CS club that treats "will this get someone hired" as the only metric that matters.
 
-# Hi, I'm Hammad! 
-Did you just land here? Welcome!!!<br><br>
-💻 Computer Science student sharing about my journey and learnings in tech!<br><br>
-🏫 Studying [BCS](https://aiu.edu.my/school-of-computing-and-informatics/) at Albukhary International University, Malaysia.<br><br>
-⌚ Currently working on Machine Learning projects using [Linear Regression](https://www.geeksforgeeks.org/machine-learning/ml-linear-regression/) <br><br>
-🚀 Working on some new specific open-source tools to help CS students.
-
-# 💻 My Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=flat&logo=cisco&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=imhammad&theme=gruvbox_light&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=imhammad&theme=gruvbox_light&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=imhammad&theme=gruvbox_light&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+ Alor Setar, Malaysia - Albukhary International University
+🔗 [Portfolio](https://imhammad.github.io/Portfolio-Website/) · [LinkedIn](https://www.linkedin.com/in/hammad-has/) ·(#)
 
 ---
 
+### What I'm actually building
 
+**🧠 Cross-Dataset EEG Seizure Detection** - Independent research
+Most seizure-detection models fall apart the moment you test them on a hospital's data they weren't trained on. I'm working under the SzCORE framework to fix that, using domain alignment (Euclidean Alignment, CORAL) with EEGNet across CHB-MIT and Siena datasets, which meant first finding and fixing the data problems nobody warns you about: an anomalous montage in one recording, inconsistent channel ordering between datasets, a byte-identical duplicate channel that would've silently poisoned results.
 
+**🔍 Research Integrity Agent** - [github.com/imhammad/research-integrity-agent](https://github.com/imhammad/research-integrity-agent)
+A tool that checks whether the citations in a paper actually say what the paper claims they say. Built after watching multiple "AI research assistants" confidently fabricate citations, this one extracts references (spaCy), fuzzy-matches them, and cross-checks against CrossRef and Semantic Scholar. 68+ passing tests, built with proper commit discipline instead of one giant push.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00FFFF&center=true&vCenter=true&width=800&lines=Greetings+Earthlings+%F0%9F%8C%8D;I+am+Hammad%2C+Code+Sentinel+%E2%9A%A1;Building+AI+Systems+from+the+Future+%F0%9F%94%AE;Monitoring+code+from+the+Alpha+Quadrant..." alt="Typing SVG" />
-</p>
+**⚡ PromptLean** - Final Year Project
+A system-wide Windows overlay that optimizes AI prompts in real time, wherever you're typing — not another ChatGPT wrapper. Built on `pywinauto`/`uiautomation` for OS-level hooks, PySide6 for the UI, `tiktoken` for token accounting, packaged with PyInstaller.
 
+**🎓 Aletheia** - Founder, [aletheia CS club]
+Founded on a "Zero Unemployment" mission: practical, portfolio-first CS education instead of theory nobody can point to in an interview. Shipped our first workshop (PROMPTED, on prompt engineering), got formal proposal paperwork approved for a five-session Arduino-for-Girls series, and I now run the club end to end, advisor relations, instructor coordination, LinkedIn presence, the works.
 
+---
+
+### Stack, for what it's worth
+
+`Python` `PySide6` `scikit-learn` · `Next.js` `React` `TypeScript` · `SQLite` `FastAPI` · Git discipline over vibes
 
