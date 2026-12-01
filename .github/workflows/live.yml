@@ -1,0 +1,54 @@
+name: Refresh live block
+on:
+  schedule:
+    - cron: "5 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install modelbump pyyaml
+      - name: Rewrite the block between the live markers
+        run: |
+          python - <<'PY'
+          import datetime, glob, os, re, yaml, modelbump
+          d = os.path.join(os.path.dirname(modelbump.__file__), "registry", "data")
+          today = datetime.date.today()
+          up = []
+          for f in glob.glob(os.path.join(d, "*.yaml")):
+              y = yaml.safe_load(open(f))
+              for m in y.get("models", []):
+                  s = m.get("shutdown")
+                  if isinstance(s, str):
+                      s = datetime.date.fromisoformat(s)
+                  if s and s >= today:
+                      up.append((s, m["id"], y["provider"]))
+          up.sort()
+          if up:
+              s, mid, prov = up[0]
+              n = (s - today).days
+              left = "today" if n == 0 else ("1 day left" if n == 1 else f"{n} days left")
+              same = sum(1 for u in up[1:] if u[0] == s)
+              extra = f" (+{same} more that day)" if same else ""
+              line = f"{mid} · {prov.capitalize() if prov != 'openai' else 'OpenAI'} · {s.day} {s:%b %Y} · {left}{extra}"
+          else:
+              line = "no announced shutdowns ahead"
+          block = ("<!-- live:start -->\n```text\nnext LLM shutdown, from modelbump's registry (updated daily)\n"
+                   f"{line}\n```\n<!-- live:end -->")
+          r = open("README.md").read()
+          r = re.sub(r"<!-- live:start.*?<!-- live:end -->", lambda _: block, r, flags=re.S)
+          open("README.md", "w").write(r)
+          print(line)
+          PY
+      - name: Commit if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Refresh live block" || exit 0
+          git push
