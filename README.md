@@ -61,7 +61,3 @@ When a neural network is pruned, quantized or distilled to run on small devices,
 **HummingBird** · final year project. A Windows overlay that improves your AI prompts in real time, in whatever app you're typing in. <sub>(code is private for now)</sub>
 
 **[Aletheia CS Club](https://aletheia-cs-club.vercel.app/)** · founder. A university CS club with one metric: does this get someone hired? Workshops, an Arduino for Girls series, and a [learning platform](https://aletheia-ashen.vercel.app/) for CS students.
-
-<br>
-
-<p align="center"><sub>The dragon is an SVG animation drawn in code. No GIFs, no JavaScript.</sub></p>
