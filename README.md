@@ -1,29 +1,67 @@
-# Hammad Hassan
+<p align="center"><img alt="Hammad Hassan. A dark red dragon circles the name and breathes fire on it." src="assets/hero.svg" width="100%"></p>
 
-Final-year CS student who'd rather ship something that catches real errors than build another to-do app. Currently splitting time between EEG signal research, a Windows AI-overlay FYP, and running a CS club that treats "will this get someone hired" as the only metric that matters.
+<p align="center">
+  I build AI systems that can show their work.<br>
+  Final-year CS at Albukhary International University. <b>Looking for an AI Engineering internship.</b>
+</p>
 
- Alor Setar, Malaysia - Albukhary International University
-🔗 [Portfolio](https://imhammad.github.io/Portfolio-Website/) · [LinkedIn](https://www.linkedin.com/in/hammad-has/) ·(#)
+<p align="center">
+  <a href="https://imhammad.github.io/Portfolio-Website/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/hammad-has/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:hammadhassan319@gmail.com">hammadhassan319@gmail.com</a>
+</p>
 
----
+<br>
 
-### What I'm actually building
+### [modelbump](https://github.com/imhammad/modelbump)
 
-** Cross-Dataset EEG Seizure Detection** - Independent research
-Most seizure-detection models fall apart the moment you test them on a hospital's data they weren't trained on. I'm working under the SzCORE framework to fix that, using domain alignment (Euclidean Alignment, CORAL) with EEGNet across CHB-MIT and Siena datasets, which meant first finding and fixing the data problems nobody warns you about: an anomalous montage in one recording, inconsistent channel ordering between datasets, a byte-identical duplicate channel that would've silently poisoned results.
+**Dependabot for LLM models.** Providers retire model versions on a schedule, and most apps only notice after theirs is gone. modelbump warns you first, tests the replacement on your own prompts, repairs the ones that got worse, and opens the upgrade pull request.
 
-** Research Integrity Agent** - [github.com/imhammad/research-integrity-agent](https://github.com/imhammad/research-integrity-agent)
-A tool that checks whether the citations in a paper actually say what the paper claims they say. Built after watching multiple "AI research assistants" confidently fabricate citations, this one extracts references (spaCy), fuzzy-matches them, and cross-checks against CrossRef and Semantic Scholar. 68+ passing tests, built with proper commit discipline instead of one giant push.
+<!-- live:start -->
+```text
+next LLM shutdown, from modelbump's registry (updated daily)
+gpt-5-2025-08-07 · OpenAI · 11 Dec 2026 · 10 days left (+5 more that day)
+```
+<!-- live:end -->
 
-** HummingBird** - Final Year Project
-A system-wide Windows overlay that optimizes AI prompts in real time, wherever you're typing — not another ChatGPT wrapper. Built on `pywinauto`/`uiautomation` for OS-level hooks, PySide6 for the UI, `tiktoken` for token accounting, packaged with PyInstaller.
+`pip install modelbump` &nbsp;·&nbsp; v1.0 &nbsp;·&nbsp; GitHub Action &nbsp;·&nbsp; [docs](https://imhammad.github.io/modelbump/)
 
-** Aletheia** - Founder, [aletheia CS club]
-Founded on a "Zero Unemployment" mission: practical, portfolio-first CS education instead of theory nobody can point to in an interview. Shipped our first workshop (PROMPTED, on prompt engineering), got formal proposal paperwork approved for a five-session Arduino-for-Girls series, and I now run the club end to end, advisor relations, instructor coordination, LinkedIn presence, the works.
+<br>
 
----
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### Stack, for what it's worth
+**[airsight](https://github.com/imhammad/airsight)**
 
-`Python` `PySide6` `scikit-learn` · `Next.js` `React` `TypeScript` · `SQLite` `FastAPI` · Git discipline over vibes
+Cheap air sensors, corrected with ML against official monitors, with a 24-hour forecast. It grades itself in public every day.
 
+[![live error](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fairsight.tailbcc5c4.ts.net%2Fv1%2Faccuracy%3Fdays%3D7&query=%24.headline_mae.corrected&label=error%20this%20week&suffix=%20%C2%B5g%2Fm%C2%B3&color=1e5a85&cacheSeconds=3600)](https://airsight.tailbcc5c4.ts.net/accuracy)
+
+</td>
+<td width="33%" valign="top">
+
+**[engram](https://github.com/imhammad/engram)**
+
+A second brain for your Mac that never goes online. It remembers what you worked on and answers questions about it with a local model.
+
+</td>
+<td width="33%" valign="top">
+
+**[calib-compress](https://github.com/imhammad/calib-compress)** <sub>research</sub>
+
+When a neural network is pruned, quantized or distilled to run on small devices, does it still know when it's unsure?
+
+</td>
+</tr>
+</table>
+
+<br>
+
+**HummingBird** · final year project. A Windows overlay that improves your AI prompts in real time, in whatever app you're typing in. <sub>(code is private for now)</sub>
+
+**[Aletheia CS Club](https://aletheia-cs-club.vercel.app/)** · founder. A university CS club with one metric: does this get someone hired? Workshops, an Arduino for Girls series, and a [learning platform](https://aletheia-ashen.vercel.app/) for CS students.
+
+<br>
+
+<p align="center"><sub>The dragon is an SVG animation drawn in code. No GIFs, no JavaScript.</sub></p>
