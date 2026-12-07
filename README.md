@@ -22,7 +22,7 @@ Every hosted LLM has an expiry date. When a provider retires one, apps either br
 <!-- live:start -->
 ```text
 next LLM shutdown, from modelbump's registry (updated daily)
-gpt-5-2025-08-07 · OpenAI · 11 Dec 2026 · 5 days left (+5 more that day)
+gpt-5-2025-08-07 · OpenAI · 11 Dec 2026 · 4 days left (+5 more that day)
 ```
 <!-- live:end -->
 
