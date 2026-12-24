@@ -34,11 +34,11 @@ gpt-5.1 · OpenAI · 1 Apr 2027 · 98 days left (+2 more that day)
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/card-airsight.svg" alt="A cheap sensor reading high on a humid night, the official monitor, and airsight's correction tracking the monitor" width="100%">
+<img src="assets/card-airsight.svg" alt="A cheap sensor reading high on a humid night, the official monitor, and AirSight's correction tracking the monitor" width="100%">
 
-**[airsight](https://github.com/imhammad/airsight)**
+**[AirSight](https://github.com/imhammad/airsight)**
 
-The Bay Area has 12 official air monitors and over 2,600 cheap sensors that read wrong whenever it's humid. airsight learns from the 39 spots where both sit side by side, corrects every sensor on the map and forecasts the next 24 hours. Then it publishes its own error, live.
+The Bay Area has 12 official air monitors and over 2,600 cheap sensors that read wrong whenever it's humid. AirSight learns from the 39 spots where both sit side by side, corrects every sensor on the map and forecasts the next 24 hours. Then it publishes its own error, live. When December's air pushed that error up, it was retrained, and the new model only went live after beating the old one on two weeks neither had seen.
 
 [![live error](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fairsight.tailbcc5c4.ts.net%2Fv1%2Faccuracy%3Fdays%3D7&query=%24.headline_mae.corrected&label=error%20this%20week&suffix=%20%C2%B5g%2Fm%C2%B3&color=1e5a85&cacheSeconds=3600)](https://airsight.tailbcc5c4.ts.net/accuracy)
 
